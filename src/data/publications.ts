@@ -50,6 +50,30 @@ export class Publication {
 
 export const PUBLICATIONS: Publication[] = [
   {
+    title: "Diagnosing Students' Cognitive Skills from Handwritten Math Work with Large Language Models",
+    authors: [
+      MEMBERS.yoonsukim,
+      MEMBERS.hyoungwookjin,
+      MEMBERS.hayondoh,
+      MEMBERS.eunhyekim,
+      MEMBERS.dongyunjung,
+      MEMBERS.seungjukim,
+      'Kiyoon Choi',
+      'Jinho Son',
+      MEMBERS.juhokim,
+    ],
+    venue: 'LAK 2027',
+    year: 2027,
+    topics: ['learning'],
+    type: 'Conference',
+    links: [
+      {
+        url: 'https://arxiv.org/abs/2504.00843',
+        type: PublicationLinkType.ARX,
+      },
+    ],
+  },
+  {
     title: 'Same Behavior, Different Feedback: Interpreting Multi-Agent Coordination Beyond Performance Metrics',
     authors: [
       [MEMBERS.jungkyungyoon, 'Donggun Lee'],
@@ -838,30 +862,6 @@ export const PUBLICATIONS: Publication[] = [
     ],
   },
   {
-    title: "Benchmarking Large Language Models for Diagnosing Students' Cognitive Skills from Handwritten Math Work",
-    authors: [
-      MEMBERS.yoonsukim,
-      MEMBERS.hyoungwookjin,
-      MEMBERS.hayondoh,
-      MEMBERS.eunhyekim,
-      MEMBERS.dongyunjung,
-      MEMBERS.seungjukim,
-      'Kiyoon Choi',
-      'Jinho Son',
-      MEMBERS.juhokim,
-    ],
-    venue: 'arXiv preprint',
-    year: 2025,
-    topics: ['learning'],
-    type: 'Preprint',
-    links: [
-      {
-        url: 'https://arxiv.org/abs/2504.00843',
-        type: PublicationLinkType.ARX,
-      },
-    ],
-  },
-  {
     title: "Proxona: Supporting Creators' Sensemaking and Ideation with LLM-Powered Audience Personas",
     authors: [MEMBERS.yoonseochoi, MEMBERS.eunjeongkang, MEMBERS.seulgichoi, 'Min Kyung Lee', MEMBERS.juhokim],
     venue: 'CHI 2025',
@@ -1538,7 +1538,7 @@ export const PUBLICATIONS: Publication[] = [
   },
   {
     title:
-      'EduLive: Re-Creating Cues for Instructor-Learner Interaction in Educational Live Streams with Learners’ Transcript-Based Annotations',
+      'EduLive: Re-Creating Cues for Instructor-Learners Interaction in Educational Live Streams with Learners’ Transcript-Based Annotations',
     authors: ['Jingchao Fang', MEMBERS.jeongeonpark, MEMBERS.juhokim, 'Hao-Chuan Wang'],
     venue: 'CSCW 2024',
     year: 2024,
