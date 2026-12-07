@@ -508,6 +508,7 @@ export const MEMBERS = {
     endYear: 2026,
     endSeason: 'Spring',
     isAlumni: true,
+    currentPosition: 'M.S. Student at CSTL KAIST',
   },
   minbeomkim: {
     firstName: 'Minbeom',
@@ -559,6 +560,7 @@ export const MEMBERS = {
     endYear: 2025,
     endSeason: 'Fall',
     isAlumni: true,
+    currentPosition: 'Ph.D. Student at UIUC',
   },
   jennyyang: {
     firstName: 'Jenny',
@@ -652,6 +654,7 @@ export const MEMBERS = {
     endYear: 2026,
     endSeason: 'Summer',
     isAlumni: true,
+    currentPosition: 'M.S. Student at GLOW Lab, KAIST',
   },
   heejinbin: {
     firstName: 'Heejin',
@@ -679,6 +682,7 @@ export const MEMBERS = {
     endYear: 2025,
     endSeason: 'Spring',
     isAlumni: true,
+    currentPosition: 'M.S. Student at Seoul National University',
   },
   jingyu: {
     firstName: 'Jingyu',
@@ -693,6 +697,7 @@ export const MEMBERS = {
     endYear: 2025,
     endSeason: 'Spring',
     isAlumni: true,
+    currentPosition: 'Ph.D. Student at UT Austin',
   },
   gosuchoi: {
     firstName: 'Gosu',
@@ -1107,6 +1112,7 @@ export const MEMBERS = {
     endSeason: 'Winter',
     isAlumni: true,
     affiliation: 'KAIST',
+    currentPosition: 'Software Engineer at NEOALI',
   },
   saetbyeolleeyouk: {
     firstName: 'Saetbyeol',
@@ -1134,6 +1140,7 @@ export const MEMBERS = {
     startSeason: 'Summer',
     isAlumni: true,
     affiliation: 'Calvin University',
+    currentPosition: 'Software Developer at SIL Global',
   },
   vedadmisirli: {
     firstName: 'Vedad',
@@ -1284,6 +1291,7 @@ export const MEMBERS = {
     affiliation: 'KAIST',
     startYear: 2024,
     startSeason: 'Winter',
+    currentPosition: 'M.S. Student at KAIST',
   },
   yokyunglee: {
     firstName: 'Yokyung',
@@ -1295,6 +1303,7 @@ export const MEMBERS = {
     affiliation: 'KAIST',
     startYear: 2023,
     startSeason: 'Summer',
+    currentPosition: 'M.S. Student at VIA Research Group, KAIST',
   },
   yoonahpark: {
     firstName: 'Yoonah',
@@ -1308,6 +1317,7 @@ export const MEMBERS = {
     startSeason: 'Winter',
     endYear: 2024,
     endSeason: 'Summer',
+    currentPosition: 'Ph.D. Student at Seoul National University',
   },
   taehyunyang: {
     firstName: 'Taehyun',
@@ -1774,6 +1784,7 @@ export const MEMBERS = {
     ],
     affiliation: 'KAIST',
     isAlumni: true,
+    currentPosition: 'Ph.D. Student at Purdue University',
   },
   hainam: {
     firstName: 'Hai',
@@ -1847,7 +1858,8 @@ export const MEMBERS = {
     endYear: 2023,
     endSeason: 'Summer',
     affiliation: 'KAIST',
-    currentPosition: 'M.S. Student at Georgia Tech',
+    firstPosition: 'M.S. Student at Georgia Tech',
+    currentPosition: 'AI Engineer at FlexTecs',
   },
   dakyeomahn: {
     firstName: 'Dakyeom',
@@ -1859,6 +1871,7 @@ export const MEMBERS = {
     endYear: 2023,
     endSeason: 'Summer',
     affiliation: 'SNU',
+    currentPosition: 'M.S. Student at Seoul National University',
   },
   nathanmekuriahaile: {
     firstName: 'Nathan Mekuria',
@@ -1870,6 +1883,7 @@ export const MEMBERS = {
     endYear: 2023,
     endSeason: 'Spring',
     affiliation: 'KAIST',
+    currentPosition: 'Software Engineer at Calici',
   },
   yoojinhong: {
     firstName: 'Yoojin',
@@ -1924,7 +1938,8 @@ export const MEMBERS = {
     endYear: 2022,
     endSeason: 'Summer',
     affiliation: 'KAIST',
-    currentPosition: 'M.S. Student at KAIST Graduate School of AI',
+    firstPosition: 'M.S. Student at KAIST Graduate School of AI',
+    currentPosition: 'Research Engineer at General Robotics',
   },
   inhwasong: {
     firstName: 'Inhwa',
@@ -1976,7 +1991,8 @@ export const MEMBERS = {
     endYear: 2022,
     endSeason: 'Summer',
     affiliation: 'KAIST',
-    currentPosition: 'M.S. Student at HCI Lab, KAIST',
+    firstPosition: 'M.S. Student at HCI Lab, KAIST',
+    currentPosition: 'Ph.D. Student at HCI Lab, KAIST',
   },
   subeenpark: {
     firstName: 'Subeen',
@@ -2067,6 +2083,8 @@ export const MEMBERS = {
     endYear: 2021,
     endSeason: 'Fall',
     affiliation: 'KAIST',
+    firstPosition: 'M.S. Student at Stanford University',
+    currentPosition: 'Ph.D. Student at UC San Diego',
   },
   jaeryoungka: {
     firstName: 'Jaeryoung',
@@ -2103,7 +2121,8 @@ export const MEMBERS = {
     startSeason: 'Winter',
     endYear: 2021,
     endSeason: 'Summer',
-    currentPosition: 'M.S. Student at HCI Lab, KAIST',
+    firstPosition: 'M.S. Student at HCI Lab, KAIST',
+    currentPosition: 'Ph.D. Student at University of Michigan',
   },
   sanghyeonlee: {
     firstName: 'Sanghyeon',
@@ -2326,6 +2345,7 @@ export const MEMBERS = {
     startYear: 2020,
     affiliation: 'University of Sydney',
     site: 'https://www.ericsunwoodoh.myportfolio.com/',
+    currentPosition: 'Product Designer at Ausmed',
   },
   nikhilprakash: {
     firstName: 'Nikhil',
@@ -2371,6 +2391,7 @@ export const MEMBERS = {
     endYear: 2019,
     endSeason: 'Summer',
     affiliation: 'KAIST',
+    firstPosition: 'M.S. Student at KAIST',
     currentPosition: 'ML Researcher at Scatter Lab',
   },
   yeonsukim: {
@@ -2507,6 +2528,7 @@ export const MEMBERS = {
     startYear: 2018,
     affiliation: 'IIT Delhi',
     site: 'https://www.cse.iitd.ac.in/~cs1160523/',
+    currentPosition: 'Staff Software Engineer at Wishlink',
   },
   hyunjonglee: {
     firstName: 'Hyunjong',
