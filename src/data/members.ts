@@ -285,6 +285,7 @@ export const MEMBERS = {
     endYear: 2026,
     endSeason: 'Summer',
     isAlumni: true,
+    currentPosition: 'M.S. Student at CSTL KAIST',
   },
   zhengwei: {
     firstName: 'Zheng',
@@ -712,6 +713,7 @@ export const MEMBERS = {
     endYear: 2026,
     endSeason: 'Spring',
     isAlumni: true,
+    currentPosition: 'Executive Staff at Adit & Arc',
   },
   seungjukim: {
     firstName: 'Seungju',
@@ -1072,6 +1074,7 @@ export const MEMBERS = {
     endSeason: 'Fall',
     isAlumni: true,
     affiliation: 'KAIST',
+    currentPosition: 'Enterprise Solutions Consultant at LG CNS',
   },
   dongyunjung: {
     firstName: 'Dong Yun',
