@@ -808,6 +808,7 @@ export const MEMBERS = {
     startSeason: 'Summer',
     endYear: 2025,
     endSeason: 'Winter',
+    currentPosition: 'R&D Head at AlgorithmLabs',
     site: 'https://sites.google.com/view/seoyoung/',
     msThesis: 'https://kixlab.github.io/website-files/theses/thesis-ms-2018-seoyoung.pdf',
     phdThesis: 'https://kixlab.github.io/website-files/theses/thesis-phd-2025-seoyoung.pdf',
@@ -823,7 +824,7 @@ export const MEMBERS = {
     startSeason: 'Winter',
     endYear: 2026,
     endSeason: 'Winter',
-    currentPosition: 'Postdoc Researcher at SkillBench',
+    currentPosition: 'Postdoc Researcher at KAIST & SkillBench',
     site: 'https://taesookim.com/',
     msThesis: 'https://kixlab.github.io/website-files/theses/thesis-ms-2022-taesoo.pdf',
     phdThesis: 'https://kixlab.github.io/website-files/theses/thesis-phd-2026-taesoo.pdf',
@@ -1411,7 +1412,7 @@ export const MEMBERS = {
   minahuh: {
     firstName: 'Mina',
     lastName: 'Huh',
-    currentPosition: 'Ph.D. Student at University of Texas, Austin',
+    currentPosition: 'Ph.D. Student at UC Berkeley',
     kixlabPosition: 'Visiting Researcher',
     isAlumni: true,
     site: 'https://minahuh.com/',
@@ -1436,7 +1437,7 @@ export const MEMBERS = {
   taewookkim: {
     firstName: 'Taewook',
     lastName: 'Kim',
-    currentPosition: 'Ph.D. Student at Northwestern University',
+    currentPosition: 'Postdoc Researcher at University of Chicago',
     kixlabPosition: 'Visiting Researcher',
     isAlumni: true,
     startYear: 2020,
@@ -1504,6 +1505,7 @@ export const MEMBERS = {
     startSeason: 'Fall',
     endYear: 2020,
     endSeason: 'Summer',
+    currentPosition: 'Assistant Professor at Islamic University of Technology',
     site: 'https://jibonnaher.github.io/',
     msThesis: 'https://kixlab.github.io/website-files/theses/thesis-ms-2020-jibon.pdf',
   },
@@ -1554,7 +1556,7 @@ export const MEMBERS = {
     endYear: 2019,
     endSeason: 'Spring',
     site: 'https://eveyhuang.com/',
-    currentPosition: 'Ph.D. Student at Northwestern University',
+    currentPosition: 'Research Assistant Professor at Northwestern University',
   },
   hyeungshikjung: {
     firstName: 'Hyeungshik',
@@ -1566,7 +1568,7 @@ export const MEMBERS = {
     endYear: 2019,
     endSeason: 'Winter',
     site: 'https://hyeungshikjung.com/',
-    currentPosition: 'Software Engineer at Coupang',
+    currentPosition: 'Staff Backend Engineer at Coupang',
     msThesis: 'https://kixlab.github.io/website-files/theses/thesis-ms-2019-hyeungshik.pdf',
   },
   yichingjanethuang: {
@@ -1603,7 +1605,7 @@ export const MEMBERS = {
     endYear: 2018,
     endSeason: 'Spring',
     site: 'https://graycoding.com/',
-    currentPosition: 'Lead Frontend Engineer at Alvin',
+    currentPosition: 'Principal Product Engineer at Alvin',
     msThesis: 'https://kixlab.github.io/website-files/theses/thesis-ms-2018-paul.pdf',
   },
   haechankim: {
@@ -1668,7 +1670,7 @@ export const MEMBERS = {
     endYear: 2018,
     endSeason: 'Fall',
     affiliation: 'SUTD',
-    currentPosition: 'Assistant Professor at Télécom Paris',
+    currentPosition: 'Professor at Télécom Paris',
     site: 'https://istd.sutd.edu.sg/people/faculty/simon-perrault',
   },
   rayhong: {
@@ -2368,7 +2370,7 @@ export const MEMBERS = {
     endYear: 2019,
     endSeason: 'Summer',
     affiliation: 'SNU',
-    currentPosition: 'Ph.D. Student at MIT',
+    currentPosition: 'Software Engineer at Google',
     site: 'https://jaeyoon.io/#/',
   },
   hyeonggeunyun: {
@@ -2642,7 +2644,7 @@ export const MEMBERS = {
     endYear: 2017,
     endSeason: 'Winter',
     affiliation: 'KAIST',
-    currentPosition: 'Ph.D. Student at MIT',
+    currentPosition: 'Co-founder at Akify',
     site: 'https://people.csail.mit.edu/soya/',
   },
   deokseongkim: {
@@ -2662,7 +2664,7 @@ export const MEMBERS = {
     startSeason: 'Winter',
     startYear: 2017,
     affiliation: 'SNU',
-    currentPosition: 'Ph.D. Student at Oxford',
+    currentPosition: 'AI Research Scientist at RØDE Microphones',
   },
   hyunsungcho: {
     firstName: 'Hyunsung',
