@@ -1220,6 +1220,7 @@ export const MEMBERS = {
     isAlumni: true,
     site: '',
     affiliation: 'KAIST',
+    currentPosition: 'M.S. Student at U&I Lab, KAIST',
   },
   sieunkim: {
     firstName: 'Sieun',
@@ -2168,6 +2169,7 @@ export const MEMBERS = {
     startSeason: 'Summer',
     startYear: 2021,
     affiliation: 'KAIST',
+    currentPosition: 'Ph.D. Student at KAIST Graduate School of AI',
   },
   hyerimlee: {
     firstName: 'Hyerim',
@@ -2201,6 +2203,8 @@ export const MEMBERS = {
     startYear: 2021,
     affiliation: 'KAIST',
     site: 'https://drive.google.com/file/d/1eRoMy9Urym-LObluYl2PJVmtNYncFZ1c/view',
+    firstPosition: 'Ph.D. Student at University of Chicago',
+    currentPosition: 'Software Engineer at TikTok',
   },
   changgeonko: {
     firstName: 'Changgeon',
@@ -2212,6 +2216,7 @@ export const MEMBERS = {
     endYear: 2021,
     endSeason: 'Winter',
     affiliation: 'KAIST',
+    currentPosition: 'Ph.D. Student at KAIST',
   },
   youngjaejang: {
     firstName: 'Youngjae',
@@ -2304,6 +2309,7 @@ export const MEMBERS = {
     endYear: 2020,
     endSeason: 'Spring',
     affiliation: 'KAIST',
+    currentPosition: 'Doctoral Researcher at Max Planck Institute for Molecular Genetics',
   },
   changyoonlee: {
     firstName: 'Changyoon',
@@ -2373,6 +2379,7 @@ export const MEMBERS = {
     endYear: 2020,
     endSeason: 'Fall',
     affiliation: 'KAIST',
+    currentPosition: 'Ph.D. Student at KAIST',
   },
   yejunkim: {
     firstName: 'Yejun',
@@ -2567,6 +2574,7 @@ export const MEMBERS = {
     startSeason: 'Winter',
     startYear: 2018,
     affiliation: 'KAIST',
+    currentPosition: 'Software Engineer at Google DeepMind',
   },
   inaryu: {
     firstName: 'Ina',
