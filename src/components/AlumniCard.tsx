@@ -52,6 +52,10 @@ const CurrentPosition = styled.div`
   color: ${Color.gray700};
 `
 
+const PositionLabel = styled.span`
+  color: ${Color.gray500};
+`
+
 const Period = styled.span`
   ${FontVariant.body_md}
   color: ${Color.gray500};
@@ -128,10 +132,27 @@ export const AlumniCard = ({ mem, showRole }: { mem: Member; showRole?: boolean 
           </ThesisLink>
         )}
       </TextRow>
-      {mem.currentPosition && (
-        <TextRow>
-          <CurrentPosition>Now {mem.currentPosition}</CurrentPosition>
-        </TextRow>
+      {mem.firstPosition && mem.firstPosition !== mem.currentPosition ? (
+        <>
+          <TextRow>
+            <CurrentPosition>
+              <PositionLabel>After KIXLAB:</PositionLabel> {mem.firstPosition}
+            </CurrentPosition>
+          </TextRow>
+          {mem.currentPosition && (
+            <TextRow>
+              <CurrentPosition>
+                <PositionLabel>Now:</PositionLabel> {mem.currentPosition}
+              </CurrentPosition>
+            </TextRow>
+          )}
+        </>
+      ) : (
+        mem.currentPosition && (
+          <TextRow>
+            <CurrentPosition>Now {mem.currentPosition}</CurrentPosition>
+          </TextRow>
+        )
       )}
     </AlumniCardContainer>
   )
