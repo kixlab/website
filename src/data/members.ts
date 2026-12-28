@@ -51,6 +51,17 @@ export class Member {
 }
 
 export const MEMBERS = {
+  jihyeonjeong: {
+    firstName: 'Jihyeon',
+    lastName: 'Jeong',
+    email: 'stophyun02@gmail.com',
+    kixlabPosition: 'Intern',
+    img: 'jihyeonjeong.jpg',
+    site: 'https://ji-hyeon-jeong.vercel.app/',
+    affiliation: "Sookmyung Women's University",
+    startYear: 2027,
+    startSeason: 'Winter',
+  },
   zijianding: {
     firstName: 'Zijian "Jason"',
     lastName: 'Ding',
