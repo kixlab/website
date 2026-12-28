@@ -51,6 +51,17 @@ export class Member {
 }
 
 export const MEMBERS = {
+  eunabyun: {
+    firstName: 'Euna',
+    lastName: 'Byun',
+    email: 'hello124@seoultech.ac.kr',
+    kixlabPosition: 'Intern',
+    img: 'eunabyun.jpg',
+    site: 'https://eunabyun.com/',
+    affiliation: 'SeoulTech',
+    startYear: 2027,
+    startSeason: 'Winter',
+  },
   taeheewon: {
     firstName: 'Taehee',
     lastName: 'Won',
