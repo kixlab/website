@@ -51,6 +51,16 @@ export class Member {
 }
 
 export const MEMBERS = {
+  taeheewon: {
+    firstName: 'Taehee',
+    lastName: 'Won',
+    email: 'taeheewon@snu.ac.kr',
+    kixlabPosition: 'Intern',
+    img: 'taeheewon.jpg',
+    affiliation: 'SNU',
+    startYear: 2027,
+    startSeason: 'Winter',
+  },
   jihyeonjeong: {
     firstName: 'Jihyeon',
     lastName: 'Jeong',
