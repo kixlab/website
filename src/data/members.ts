@@ -51,6 +51,16 @@ export class Member {
 }
 
 export const MEMBERS = {
+  jongbumjang: {
+    firstName: 'Jongbum',
+    lastName: 'Jang',
+    email: 'wwq718@kaist.ac.kr',
+    kixlabPosition: 'Intern',
+    img: 'jongbumjang.jpg',
+    affiliation: 'KAIST',
+    startYear: 2027,
+    startSeason: 'Winter',
+  },
   eunabyun: {
     firstName: 'Euna',
     lastName: 'Byun',
