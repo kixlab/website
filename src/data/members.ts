@@ -89,7 +89,7 @@ export const MEMBERS = {
     kixlabPosition: 'Intern',
     img: 'jihyeonjeong.jpg',
     site: 'https://ji-hyeon-jeong.vercel.app/',
-    affiliation: "SMWU",
+    affiliation: 'SMWU',
     startYear: 2027,
     startSeason: 'Winter',
   },
