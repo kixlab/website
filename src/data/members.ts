@@ -156,6 +156,9 @@ export const MEMBERS = {
     affiliation: 'KAIST',
     startYear: 2026,
     startSeason: 'Fall',
+    endYear: 2026,
+    endSeason: 'Fall',
+    isAlumni: true,
   },
   jiyeonpark: {
     firstName: 'Jiyeon',
@@ -256,6 +259,9 @@ export const MEMBERS = {
     affiliation: 'SNU',
     startYear: 2026,
     startSeason: 'Summer',
+    endYear: 2026,
+    endSeason: 'Fall',
+    isAlumni: true,
   },
   chaeyeonlee: {
     firstName: 'Chaeyeon',
@@ -277,6 +283,9 @@ export const MEMBERS = {
     affiliation: 'CMU',
     startYear: 2026,
     startSeason: 'Summer',
+    endYear: 2026,
+    endSeason: 'Fall',
+    isAlumni: true,
   },
   oshanmudannayake: {
     firstName: 'Oshan',
@@ -419,6 +428,9 @@ export const MEMBERS = {
     affiliation: 'SNU',
     startYear: 2026,
     startSeason: 'Winter',
+    endYear: 2026,
+    endSeason: 'Fall',
+    isAlumni: true,
   },
   gahyunkim: {
     firstName: 'Gahyun',
@@ -429,6 +441,9 @@ export const MEMBERS = {
     affiliation: 'SKKU',
     startYear: 2026,
     startSeason: 'Summer',
+    endYear: 2026,
+    endSeason: 'Fall',
+    isAlumni: true,
   },
   juhyeonchoi: {
     firstName: 'Juhyeon',
