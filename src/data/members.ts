@@ -51,6 +51,16 @@ export class Member {
 }
 
 export const MEMBERS = {
+  dougwon: {
+    firstName: 'Dou',
+    lastName: 'Gwon',
+    email: 'gwonn.dou@gmail.com',
+    kixlabPosition: 'Intern',
+    img: 'dougwon.jpg',
+    affiliation: 'SFU',
+    startYear: 2027,
+    startSeason: 'Winter',
+  },
   geonwoohan: {
     firstName: 'Geonwoo',
     lastName: 'Han',
