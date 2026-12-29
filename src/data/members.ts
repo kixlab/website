@@ -51,6 +51,17 @@ export class Member {
 }
 
 export const MEMBERS = {
+  jangwoopark: {
+    firstName: 'Jangwoo',
+    lastName: 'Park',
+    email: 'jwoo5377@gmail.com',
+    kixlabPosition: 'Intern',
+    img: 'jangwoopark.jpg',
+    site: 'https://jwoo5377.github.io/',
+    affiliation: 'HYU',
+    startYear: 2027,
+    startSeason: 'Winter',
+  },
   geonwoohan: {
     firstName: 'Geonwoo',
     lastName: 'Han',
