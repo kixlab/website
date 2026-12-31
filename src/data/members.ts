@@ -51,6 +51,16 @@ export class Member {
 }
 
 export const MEMBERS = {
+  jiyeonoh: {
+    firstName: 'Jiyeon',
+    lastName: 'Oh',
+    email: 'jxrowe@yonsei.ac.kr',
+    kixlabPosition: 'Intern',
+    img: 'jiyeonoh.jpg',
+    affiliation: 'Yonsei',
+    startYear: 2027,
+    startSeason: 'Winter',
+  },
   dougwon: {
     firstName: 'Dou',
     lastName: 'Gwon',
