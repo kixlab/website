@@ -51,7 +51,7 @@ export class Member {
 }
 
 export const MEMBERS = {
-    jiyeonoh: {
+  jiyeonoh: {
     firstName: 'Jiyeon',
     lastName: 'Oh',
     email: 'jxrowe@yonsei.ac.kr',
