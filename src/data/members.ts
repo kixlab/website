@@ -58,6 +58,9 @@ export const MEMBERS = {
     kixlabPosition: 'Intern',
     img: 'dougwon.jpg',
     affiliation: 'SFU',
+    startYear: 2027,
+    startSeason: 'Winter',
+  },
   jangwoopark: {
     firstName: 'Jangwoo',
     lastName: 'Park',
