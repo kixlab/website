@@ -16,6 +16,13 @@ export class Post {
 
 export const POSTS: Post[] = [
   {
+    title: 'Three Ph.D. students and two M.S. students successfully defended their theses',
+    date: new Date('2027-01-01'),
+    categories: ['news'],
+    summary:
+      'We are proud to announce that Hyunwoo, Kihoon, and Yoonseo successfully defended their Ph.D. dissertations, and Daeheon and Hyehyun successfully defended their M.S. theses. Congratulations to all!',
+  },
+  {
     title: 'Three papers accepted to NeurIPS 2026 Workshops and One got Spotlight!',
     date: new Date('2026-10-31'),
     categories: ['publication'],
