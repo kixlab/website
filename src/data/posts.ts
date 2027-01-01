@@ -16,6 +16,13 @@ export class Post {
 
 export const POSTS: Post[] = [
   {
+    title: 'A paper accepted to LAK 2027',
+    date: new Date('2026-11-25'),
+    categories: ['publication'],
+    summary:
+      'Our paper "Diagnosing Students\' Cognitive Skills from Handwritten Math Work with Large Language Models" led by Yoonsu has been accepted to [LAK 2027](https://www.solaresearch.org/events/lak/lak27/). Congratulations!',
+  },
+  {
     title: 'Three papers accepted to NeurIPS 2026 Workshops and One got Spotlight!',
     date: new Date('2026-10-31'),
     categories: ['publication'],
