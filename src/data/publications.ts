@@ -274,6 +274,10 @@ export const PUBLICATIONS: Publication[] = [
         url: 'https://openreview.net/forum?id=Sk6wuoyjIy',
         type: PublicationLinkType.OR,
       },
+      {
+        url: 'https://proceedings.colm.cc/paper_files/paper/2026/file/9ad996b5c45130de2bc00b60d8607904-Paper-Conference.pdf',
+        type: PublicationLinkType.PDF,
+      },
     ],
   },
   {
